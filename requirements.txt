@@ -1,0 +1,4 @@
+Pillow
+pillow-avif-plugin
+pillow-heif
+reportlab
